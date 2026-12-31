@@ -22,7 +22,7 @@ jobs:
       with:
         arch: arm64
         compiler: clang/12
-        defconfig: sweet_defconfig
+        defconfig: vendor/sweet_defconfig
         image: Image.gz-dtb
 
     - name: Upload Kernel and Module
