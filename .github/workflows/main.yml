@@ -23,7 +23,7 @@ jobs:
         arch: arm64
         compiler: clang/12
         defconfig: vendor/sweet_defconfig
-        image: Image.gz-dtb
+        image: Image.gz
 
     - name: Upload Kernel and Module
       uses: actions/upload-artifact@v4
